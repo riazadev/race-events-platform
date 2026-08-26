@@ -2,7 +2,7 @@
 
 Plataforma web para la organización y gestión de competiciones de carreras de montaña: inscripción de atletas, consulta de resultados, y administración de competiciones, sponsors y puntos de control.
 
-> Proyecto académico en equipo (4 personas) — asignatura *Diseño e Implementación de Sistemas de Información*, Universitat Jaume I.
+
 
 ## 🧑‍💻 Mi rol en el proyecto
 
